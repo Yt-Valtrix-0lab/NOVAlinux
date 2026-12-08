@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NovaKernel" parent="Theme.Material3.Dark.NoActionBar">
+
+        <!-- Deep space background with glow (layered gradient) -->
+        <item name="android:windowBackground">@drawable/bg_screen</item>
+        <item name="android:colorBackground">#080D18</item>
+        <item name="android:statusBarColor">#080D18</item>
+        <item name="android:navigationBarColor">#04060D</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <!-- Cyan primary -->
+        <item name="colorPrimary">#22D3EE</item>
+        <item name="colorOnPrimary">#04222A</item>
+        <item name="colorPrimaryContainer">#0E3A45</item>
+        <item name="colorOnPrimaryContainer">#A5F3FC</item>
+
+        <!-- Violet secondary -->
+        <item name="colorSecondary">#8B5CF6</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorControlActivated">#22D3EE</item>
+
+        <!-- Dark glass surfaces -->
+        <item name="colorSurface">#0F1726</item>
+        <item name="colorOnSurface">#F8FAFC</item>
+        <item name="colorSurfaceContainer">#111A2E</item>
+        <item name="colorSurfaceContainerHigh">#161E33</item>
+        <item name="colorOutline">#334155</item>
+    </style>
+</resources>
